@@ -1,0 +1,51 @@
+import BatyrevManinMalleShafarevich
+
+-- Section 1.2 and Section 2: Unconditional Vojta big-to-ample reduction, lattice norms, and field counting
+#print axioms BatyrevManinMalleShafarevich.big_to_ample_vojta_tolerance
+#print axioms BatyrevManinMalleShafarevich.vojta_local_different_monotone
+#print axioms BatyrevManinMalleShafarevich.am_gm_norm_lower_bound_ge_one
+#print axioms BatyrevManinMalleShafarevich.am_gm_norm_lower_bound
+#print axioms BatyrevManinMalleShafarevich.inertia_tame_lcm_bound
+#print axioms BatyrevManinMalleShafarevich.compositum_root_discriminant_bound
+#print axioms BatyrevManinMalleShafarevich.ram_exponent_cancellation
+#print axioms BatyrevManinMalleShafarevich.discriminant_multiplicity_sum
+#print axioms BatyrevManinMalleShafarevich.weak_malle_exponent_scaling
+#print axioms BatyrevManinMalleShafarevich.selmer_to_rank_bound
+#print axioms BatyrevManinMalleShafarevich.selmer_rank_sublinear_bound
+#print axioms BatyrevManinMalleShafarevich.class_group_prime_power_bound
+
+-- Sections 3 and 4: Unconditional Darda–Yasuda counterexamples, Campana thresholds, and tangent submodularity
+#print axioms BatyrevManinMalleShafarevich.dy_section_dimension_27
+#print axioms BatyrevManinMalleShafarevich.dy_age_and_raising_function
+#print axioms BatyrevManinMalleShafarevich.dy_non_pseudoeffective_crossing
+#print axioms BatyrevManinMalleShafarevich.dy_cancellation_exponent
+#print axioms BatyrevManinMalleShafarevich.lehmann_tanimoto_bundle_exponents
+#print axioms BatyrevManinMalleShafarevich.campana_threshold_monotonicity
+#print axioms BatyrevManinMalleShafarevich.campana_capped_boundary_ineq
+#print axioms BatyrevManinMalleShafarevich.flexible_rebate_bound
+#print axioms BatyrevManinMalleShafarevich.tangent_submodularity_descent
+#print axioms BatyrevManinMalleShafarevich.submodular_max_degree_unique
+#print axioms BatyrevManinMalleShafarevich.harder_narasimhan_positive_part_unique
+
+-- Sections 5, 6, and 7: Unconditional Shafarevich regulator, uniform torsion, and arithmetic dynamics
+#print axioms BatyrevManinMalleShafarevich.zarhin_eight_slot_degree_bound
+#print axioms BatyrevManinMalleShafarevich.effective_height_certification_window
+#print axioms BatyrevManinMalleShafarevich.torsion_frame_counting_ineq
+#print axioms BatyrevManinMalleShafarevich.weil_restriction_depth_bound
+#print axioms BatyrevManinMalleShafarevich.henon_nonarchimedean_radii_nonneg
+#print axioms BatyrevManinMalleShafarevich.henon_tridiagonal_degree_sum
+#print axioms BatyrevManinMalleShafarevich.henon_branch_poly_leading_coeff
+#print axioms BatyrevManinMalleShafarevich.henon_certificate_height_bound
+#print axioms BatyrevManinMalleShafarevich.henon_dynamical_lang_gap
+#print axioms BatyrevManinMalleShafarevich.p1_discriminant_height_bound
+#print axioms BatyrevManinMalleShafarevich.inscribed_cube_in_ball
+#print axioms BatyrevManinMalleShafarevich.shafarevich_regulator_scaling
+
+-- Headline Theorems A–G (Theorem A unconditional; Theorems B–G conditional over EffectiveVojtaGeometryModel)
+#print axioms BatyrevManinMalleShafarevich.theorem_A
+#print axioms BatyrevManinMalleShafarevich.theorem_B
+#print axioms BatyrevManinMalleShafarevich.theorem_C
+#print axioms BatyrevManinMalleShafarevich.theorem_D
+#print axioms BatyrevManinMalleShafarevich.theorem_E
+#print axioms BatyrevManinMalleShafarevich.theorem_F
+#print axioms BatyrevManinMalleShafarevich.theorem_G

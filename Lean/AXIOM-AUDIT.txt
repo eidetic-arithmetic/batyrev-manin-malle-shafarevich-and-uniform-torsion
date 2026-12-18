@@ -1,0 +1,56 @@
+'BatyrevManinMalleShafarevich.big_to_ample_vojta_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.vojta_local_different_monotone' depends on axioms: [propext]
+'BatyrevManinMalleShafarevich.am_gm_norm_lower_bound_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.am_gm_norm_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.inertia_tame_lcm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.compositum_root_discriminant_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BatyrevManinMalleShafarevich.ram_exponent_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.discriminant_multiplicity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.weak_malle_exponent_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.selmer_to_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.selmer_rank_sublinear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.class_group_prime_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.dy_section_dimension_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.dy_age_and_raising_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.dy_non_pseudoeffective_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BatyrevManinMalleShafarevich.dy_cancellation_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.lehmann_tanimoto_bundle_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BatyrevManinMalleShafarevich.campana_threshold_monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.campana_capped_boundary_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.flexible_rebate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.tangent_submodularity_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.submodular_max_degree_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.harder_narasimhan_positive_part_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BatyrevManinMalleShafarevich.zarhin_eight_slot_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.effective_height_certification_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BatyrevManinMalleShafarevich.torsion_frame_counting_ineq' depends on axioms: [propext, Quot.sound]
+'BatyrevManinMalleShafarevich.weil_restriction_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.henon_nonarchimedean_radii_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BatyrevManinMalleShafarevich.henon_tridiagonal_degree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.henon_branch_poly_leading_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BatyrevManinMalleShafarevich.henon_certificate_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.henon_dynamical_lang_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.p1_discriminant_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.inscribed_cube_in_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.shafarevich_regulator_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.theorem_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.theorem_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.theorem_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.theorem_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.theorem_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BatyrevManinMalleShafarevich.theorem_G' depends on axioms: [propext, Classical.choice, Quot.sound]
