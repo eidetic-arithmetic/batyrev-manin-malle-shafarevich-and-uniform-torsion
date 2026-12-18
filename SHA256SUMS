@@ -1,8 +1,8 @@
 3131783d82f971e1a661deab7c0888410a6cdf225968b5a0989816e70a1878c6  ./.gitattributes
 63ca6fb72f21a389387477d76048311d6de90217249f3c8ac770dbcf36ec414a  ./.github/workflows/verify.yml
 fa75dbed7547bcf07a36fcd63bea43b4ae760245b2d76faff4dff589da3e013f  ./.gitignore
-002c4079eb8cfba940733b77feee50962db4d0932a895f5dc47d61405a51de3c  ./CITATION.cff
-bb7d48e18913bed2135b322c23d8a012304ff4dbfb4e268cb1e141bb3710fe48  ./LICENSE
+0f88941dd5bc68595800de4a42f3399e63d0d12e7d83bf8773d04dc999432911  ./CITATION.cff
+75dc85b5ef4ed4871d79423e99b8559380866e04c8e28fa70726e37b6ec2053f  ./LICENSE
 756eed3775ff973c54c2b558862e1a18da40bc0b8ddf6b919afaa14ee14dafb1  ./Lean/AXIOM-AUDIT.txt
 a45faadd66f8e12683435780ca89dbb92cb222444c7fdec7bfb7eccd544d4029  ./Lean/Audit.lean
 169ed68a0910297e2c7c59925334c77481b1b8cc6e857fadab67567c5fd8df8d  ./Lean/BatyrevManinMalleShafarevich.lean
@@ -14,9 +14,9 @@ e564a00c71dc50a6e62fae2859a4eb0d55292d6d0be3e9ecf211422a3bce104a  ./Lean/Batyrev
 a674e4719d21e2a0a0e548e27a330e2e5fa685156df12fddacae2bb80994b7a2  ./Lean/lake-manifest.json
 6e27871bd20f529589916898c8a43d9f2d3314eab3c02105c55250b816b51c3a  ./Lean/lakefile.toml
 582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  ./Lean/lean-toolchain
-d82e57678bedc3ee47820dcbd5be41938b1e363cfe5de5d715bfc8c0f7186bf2  ./README.md
-1f3708a908c8fd83b17feca84f9dad3a2c61632b8174a2ea95b34139ee6f3d3b  ./papers/batyrev-manin-malle-shafarevich-and-uniform-torsion/Batyrev-Manin-Malle-Shafarevich-and-Uniform-Torsion.pdf
-fca60528d7cd17c3ca061b0b9413a6578f990c8d5bfa9dd502dab0d0fa10165f  ./papers/batyrev-manin-malle-shafarevich-and-uniform-torsion/Batyrev-Manin-Malle-Shafarevich-and-Uniform-Torsion.tex
+4876508712382e7334eeda5b2934886263e523ade263e2379e9d141543b36edd  ./README.md
+56339f48c27092c99644001670dc9331a10526c9091a4e11534965c2093484d8  ./papers/batyrev-manin-malle-shafarevich-and-uniform-torsion/Batyrev-Manin-Malle-Shafarevich-and-Uniform-Torsion.pdf
+a574d166375153ca7d37d873f2cdc1a2ab9ede6576f53e494f820eafe03a3998  ./papers/batyrev-manin-malle-shafarevich-and-uniform-torsion/Batyrev-Manin-Malle-Shafarevich-and-Uniform-Torsion.tex
 8926051670fc72f5d2aa1ab20365be5e1c64f618b2478ff2e927132c6199ec82  ./papers/batyrev-manin-malle-shafarevich-and-uniform-torsion/PROOF-AUDIT.md
 75568333ce6edc9780322548d6e7eee6f7caef346fc4953394a5f36dbfb66101  ./scripts/check_axioms.py
 b3ca089fba4060aaa8d245f57847cf48c66da9cce7cd66a67dad24b7984194b1  ./scripts/verify.sh
